@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "graph",
+    "name": "Graph Theory",
+    "tagId": "24"
+  },
+  "updatedAt": "2026-12-31T06:17:16.161Z",
+  "problems": [
+    {
+      "frontendId": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "problemName": "1791-find-center-of-star-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+      "folderPath": "1791-find-center-of-star-graph/",
+      "readmePath": "1791-find-center-of-star-graph/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1791-find-center-of-star-graph.cpp",
+          "path": "1791-find-center-of-star-graph/1791-find-center-of-star-graph.cpp",
+          "sha": "455e13d3d9122e73b5e3e8b8f43fe360dc4611c2",
+          "lastSyncedAt": "2026-12-31T06:17:16.161Z"
+        }
+      ]
+    }
+  ]
+}
